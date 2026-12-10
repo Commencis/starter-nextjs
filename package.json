@@ -6,7 +6,7 @@
   "author": "Commencis WEB Team",
   "license": "Apache-2.0",
   "engines": {
-    "node": "24.23.0"
+    "node": "24.24.0"
   },
   "packageManager": "pnpm@12.27.0",
   "scripts": {
