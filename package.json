@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "clsx": "2.1.1",
-    "next": "16.5.0",
+    "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-remove-scroll": "2.7.2",
@@ -50,7 +50,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@commencis/commitlint-config": "4.1.1",
     "@commencis/eslint-config": "3.8.1",
     "@commencis/lint-staged-config": "3.3.0",
@@ -61,19 +61,19 @@
     "@storybook/addon-docs": "10.6.10",
     "@storybook/nextjs-vite": "10.6.10",
     "@svgr/cli": "8.1.0",
-    "@types/node": "24.19.4",
-    "@types/react": "19.3.3",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
     "changesets-changelog-clean": "1.4.0",
     "eslint": "9.39.5",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "prettier": "3.10.2",
-    "sass": "1.108.2",
+    "prettier": "3.10.3",
+    "sass": "1.109.0",
     "storybook": "10.6.10",
     "stylelint": "17.16.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   }
 }
