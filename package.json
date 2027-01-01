@@ -68,12 +68,12 @@
     "changesets-changelog-clean": "1.4.0",
     "eslint": "9.39.5",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.3",
     "sass": "1.109.0",
     "storybook": "10.6.11",
     "stylelint": "17.16.0",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "typescript": "6.0.3"
   }
 }
